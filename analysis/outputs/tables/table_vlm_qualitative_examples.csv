@@ -1,0 +1,7 @@
+trial_id,elapsed_time_ms,mediapipe_category,vlm_attention_target,vlm_confidence,vlm_scene_summary,ambiguous_case,snapshot_path
+T1,4050,looking,phone,high,A man with a beard is sitting and looking at something on his phone.,True,
+T1,25448,not_looking,phone,high,A man is using a smartphone while standing next to a whiteboard.,False,
+T1  ,51823,looking,robot,high,A man with glasses and a black shirt is sitting in front of a whiteboard.,False,
+T1,10553,looking,robot,high,A man with a beard and mustache is wearing a black shirt with an orange logo on it.,False,
+T1,15978,looking,elsewhere,high,A man with a beard is sitting and looking down.,True,
+T1  ,34901,no_face,elsewhere,high,A woman with curly hair is looking down at her desk.,True,

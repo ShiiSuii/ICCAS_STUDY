@@ -1,0 +1,10 @@
+mediapipe_category,vlm_attention_target,count,percentage_total,percentage_within_mediapipe_category
+looking,robot,163,35.2,63.9
+looking,phone,48,10.4,18.8
+looking,elsewhere,44,9.5,17.3
+not_looking,robot,78,16.8,60.9
+not_looking,phone,27,5.8,21.1
+not_looking,elsewhere,23,5.0,18.0
+no_face,robot,44,9.5,55.0
+no_face,phone,16,3.5,20.0
+no_face,elsewhere,20,4.3,25.0

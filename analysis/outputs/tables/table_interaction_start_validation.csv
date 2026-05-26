@@ -1,0 +1,8 @@
+trial_id,participant_id,condition,scenario,started_in_sleeping,person_detected,wake_up_triggered,attention_detected,interaction_started,speech_started,valid_start_sequence,time_to_person_detected_ms,time_to_attention_detected_ms,time_to_interaction_start_ms,notes
+T1,1,A,1,False,True,False,True,True,False,False,1084,2809,8311,Start sequence incomplete or out of order
+T1 ,2,A,2,False,True,False,True,True,False,False,958,3522,6687,Start sequence incomplete or out of order
+T2,2,B,2,False,True,False,True,True,False,False,937,2534,7164,Start sequence incomplete or out of order
+T1  ,3,A,1,False,True,False,True,True,False,False,925,1753,5355,Start sequence incomplete or out of order
+T1    ,3,B,1,False,True,False,True,True,False,False,992,1922,5620,Start sequence incomplete or out of order
+T1   ,3,B,2,False,True,False,True,True,False,False,1009,2038,5873,Start sequence incomplete or out of order
+T1     ,4,B,2,False,True,False,True,True,False,False,972,2065,6235,Start sequence incomplete or out of order

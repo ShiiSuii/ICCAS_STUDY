@@ -1,0 +1,20 @@
+# Photos and sensitive info
+logs/snapshots/
+validation_frames/
+*.jpg
+*.png
+*.jpeg
+
+# Virtual environments
+.venv/
+.venviccas/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Large binaries and archives
+*.tar.zst
+*.tgz
+*.mp4
+*.avi

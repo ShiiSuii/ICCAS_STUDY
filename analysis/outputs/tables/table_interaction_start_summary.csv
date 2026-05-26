@@ -1,0 +1,2 @@
+n_trials,valid_start_sequence_count,valid_start_sequence_rate,person_detected_rate,wake_up_success_rate,attention_detected_rate,interaction_started_rate,mean_time_to_person_detected_ms,mean_time_to_attention_detected_ms,mean_time_to_interaction_start_ms
+7,0,0.0,1.0,0.0,1.0,1.0,982.4285714285714,2377.5714285714284,6463.571428571428

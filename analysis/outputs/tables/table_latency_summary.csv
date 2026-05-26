@@ -1,0 +1,4 @@
+condition,scenario,event_type,mean_ms,std_ms,median_ms,min_ms,max_ms
+B,2,action_latency,34.7,1.2,34.0,34,36
+B,2,detection_latency,4573.0,1005.4,4827.0,3465,5427
+B,2,total_latency,4607.7,1005.6,4863.0,3499,5461

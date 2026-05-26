@@ -1,0 +1,5 @@
+actuator,event,status,baseline_mean,response_peak,response_delta,settling_time_ms,n_events
+neck_pitch,user_distracted -> waiting,informative,348.0,446.7,98.7,15.1,27
+upper_eyelids,user_distracted -> waiting,informative,316.0,277.4,-38.7,148.7,27
+neck_pitch,waiting -> resume_interaction,informative,349.3,380.0,30.7,1.8,18
+upper_eyelids,waiting -> resume_interaction,informative,320.0,273.8,-46.3,0.3,18

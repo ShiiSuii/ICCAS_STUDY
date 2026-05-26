@@ -1,0 +1,8 @@
+trial_id,total_duration_s,mediapipe_total_frames,mediapipe_effective_fps_mean,mediapipe_effective_period_ms,vlm_total_requests,vlm_successful_requests,vlm_mean_latency_ms,vlm_std_latency_ms,vlm_mean_period_s,vlm_effective_hz,ratio_mediapipe_to_vlm_frequency
+T1,76.22,14370,188.5,5.3,119,119,3071.4,427.6,0.64,1.56,120.8
+T1 ,38.58,2170,56.2,17.8,22,22,3054.5,180.5,1.75,0.57,98.6
+T2,39.81,2379,59.8,16.7,24,24,3062.9,197.9,1.66,0.6,99.1
+T1  ,75.11,30191,401.9,2.5,262,262,3061.4,234.9,0.29,3.49,115.2
+T1    ,79.37,2378,30.0,33.4,15,15,2935.3,121.8,5.29,0.19,158.5
+T1   ,58.74,1759,29.9,33.4,17,17,2899.9,83.2,3.46,0.29,103.5
+T1     ,27.45,824,30.0,33.3,8,8,3641.6,1198.8,3.43,0.29,103.0
